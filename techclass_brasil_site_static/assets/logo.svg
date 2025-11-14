@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="120" viewBox="0 0 400 120">
+  <rect width="400" height="120" rx="12" fill="#0b3b66"/>
+  <g transform="translate(20,20)">
+    <rect width="54" height="36" rx="4" fill="#fff"/>
+    <rect x="10" y="-6" width="12" height="12" fill="#fff" opacity="0.08"/>
+    <rect x="32" y="-6" width="8" height="12" fill="#fff" opacity="0.08"/>
+    <text x="90" y="28" font-family="Verdana" font-size="28" fill="#ffffff">TechClass <tspan font-weight="700">Brasil</tspan></text>
+    <text x="90" y="52" font-family="Verdana" font-size="12" fill="#cfe6ff">Aprenda tecnologia do zero ao avançado</text>
+  </g>
+</svg>
